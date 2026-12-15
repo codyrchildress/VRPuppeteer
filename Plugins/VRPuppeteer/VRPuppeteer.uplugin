@@ -1,0 +1,46 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "VR Puppeteer",
+	"Description": "Profile-driven puppeteering: Valve Index controllers drive Control Rig characters live, in VR or from a monitor, with optional recording to Sequencer.",
+	"Category": "Animation",
+	"CreatedBy": "VR Puppeteer",
+	"DocsURL": "https://github.com/codyrchildress/VRPuppeteer#readme",
+	"SupportURL": "https://github.com/codyrchildress/VRPuppeteer/issues",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Modules": [
+		{
+			"Name": "VRPuppeteerRuntime",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "VRPuppeteerLiveLink",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "VRPuppeteerEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{ "Name": "ControlRig", "Enabled": true },
+		{ "Name": "LiveLink", "Enabled": true },
+		{ "Name": "LiveLinkXR", "Enabled": true },
+		{ "Name": "LiveLinkControlRig", "Enabled": true },
+		{ "Name": "Locomotor", "Enabled": true },
+		{ "Name": "OpenXR", "Enabled": true },
+		{ "Name": "OpenXRHandTracking", "Enabled": true },
+		{ "Name": "EnhancedInput", "Enabled": true },
+		{ "Name": "Takes", "Enabled": true },
+		{ "Name": "DeformerGraph", "Enabled": true },
+		{ "Name": "SequencerScripting", "Enabled": true },
+		{ "Name": "PythonScriptPlugin", "Enabled": true },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true },
+		{ "Name": "LevelSequenceEditor", "Enabled": true }
+	]
+}

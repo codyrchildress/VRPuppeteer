@@ -1,0 +1,12 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.9",
+	"Category": "",
+	"Description": "VR Puppeteer sample project: puppeteer Control Rig characters with Valve Index controllers, in VR or from a monitor.",
+	"Plugins": [
+		{
+			"Name": "VRPuppeteer",
+			"Enabled": true
+		}
+	]
+}

@@ -1,0 +1,15 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Dist/
+.vs/
+.vscode/
+.idea/
+__pycache__/
+*.sln
+*.slnx
+*.suo
+Content/Developers/
+Content/Collections/
+UE_Placeholder.uasset
